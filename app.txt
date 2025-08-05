@@ -1,0 +1,4 @@
+function addStudent(name, rollNo)
+{
+	console.log("Student added:", name, rollNo);
+}
